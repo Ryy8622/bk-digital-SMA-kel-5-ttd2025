@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bimbingan dan Konseling | Kelompok 5</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <!-- Kelompok bisa upload logo.png ke folder assets/ lalu uncomment img line below -->
+        <!-- <img src="assets/logo.png" alt="Logo BK" class="logo" /> -->
+        <h1>Bimbingan dan Konseling</h1>
+        <p class="subtitle">Kelompok 5 — Universitas Sultan Ageng Tirtayasa</p>
+      </div>
+      <nav class="main-nav">
+        <a href="#home">Beranda</a>
+        <a href="#layanan">Layanan</a>
+        <a href="#kontak">Kontak</a>
+        <a href="#admin">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="container section home">
+      <h2>Selamat Datang</h2>
+      <p>
+        Website layanan <strong>Bimbingan dan Konseling</strong> untuk siswa SMA.
+        Dibuat oleh <em>Kelompok 5</em> (Tiwi, Syauqi, Nabilla, Muhammad Fakhri, Zhafira).
+      </p>
+    </section>
+
+    <section id="layanan" class="container section">
+      <h2>Layanan Kami</h2>
+      <p>Kami menyediakan layanan: konseling akademik, masalah pribadi, konseling karier, dan rujukan bila diperlukan.</p>
+
+      <div id="poster-list" class="poster-list" aria-live="polite">
+        <!-- Poster akan ditampilkan di sini (dari admin upload / localStorage) -->
+      </div>
+
+    </section>
+
+    <section id="kontak" class="container section">
+      <h2>Kontak</h2>
+      <div class="contact-cards">
+        <div class="card">
+          <h3>Email Layanan</h3>
+          <p id="contact-email">layanandigitalbkkel5ttd2025@gmail.com</p>
+        </div>
+        <div class="card">
+          <h3>WhatsApp</h3>
+          <p id="contact-wa">6283824100268</p>
+        </div>
+        <div class="card">
+          <h3>Instagram</h3>
+          <p id="contact-ig">-</p>
+        </div>
+      </div>
+
+      <h3>Kirim Pesan Konseling</h3>
+      <form id="contact-form" class="contact-form">
+        <input type="text" id="sender-name" placeholder="Nama lengkap" required />
+        <input type="text" id="sender-class" placeholder="Kelas (contoh: XII IPA 1)" />
+        <textarea id="sender-message" placeholder="Tuliskan pesan/permintaan konseling..." required></textarea>
+        <button type="submit">Kirim Pesan</button>
+        
+      </form>
+
+      <div id="message-out" class="message-out"></div>
+    </section>
+
+      <div class="card admin-card poster-management">
+        <h3>Manajemen Poster</h3>
+        <div id="admin-poster-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Bimbingan dan Konseling | Kelompok 5 — Universitas Sultan Ageng Tirtayasa</p>
+    </div>
+  </footer>
+
+<script src="config.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
